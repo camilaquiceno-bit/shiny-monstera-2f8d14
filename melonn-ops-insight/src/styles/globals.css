@@ -1,0 +1,17 @@
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=Roboto:wght@400;500;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --melonn-primary: #4929A1;
+  --melonn-secondary: #4727AC;
+  --melonn-accent: #130A5D;
+  --melonn-light: #EDE9FC;
+  --melonn-lighter: #F5F3FF;
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: 'Roboto', sans-serif; background: #F8F7FF; color: #1A1A2E; }
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+.section-anim { animation: fadeIn 0.35s ease; }
